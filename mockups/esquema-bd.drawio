@@ -1,0 +1,106 @@
+<mxfile host="app.diagrams.net" agent="ROMBI" version="24.7.17">
+  <diagram id="esquema-bd-rombi" name="Esquema Base de Dados">
+    <mxGraphModel dx="1200" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="tbl-utilizadores" value="utilizadores" style="shape=table;startSize=32;container=1;collapsible=1;childLayout=tableLayout;fixedRows=1;rowLines=1;fontStyle=1;align=center;resizeLast=1;fillColor=#C00000;fontColor=#ffffff;strokeColor=#C00000;" vertex="1" parent="1">
+          <mxGeometry x="40" y="100" width="270" height="212" as="geometry" />
+        </mxCell>
+        <mxCell id="u-r1" value="PK   id                              INTEGER" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;top=0;left=0;bottom=0;right=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontStyle=0;align=left;spacingLeft=8;fillColor=#ffffff;fontColor=#222222;" vertex="1" parent="tbl-utilizadores">
+          <mxGeometry y="32" width="270" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="u-r2" value="       nome                     TEXT · UNIQUE" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;top=0;left=0;bottom=0;right=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontStyle=0;align=left;spacingLeft=8;fillColor=#ffffff;fontColor=#222222;" vertex="1" parent="tbl-utilizadores">
+          <mxGeometry y="62" width="270" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="u-r3" value="       email                    TEXT · UNIQUE" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;top=0;left=0;bottom=0;right=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontStyle=0;align=left;spacingLeft=8;fillColor=#ffffff;fontColor=#222222;" vertex="1" parent="tbl-utilizadores">
+          <mxGeometry y="92" width="270" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="u-r4" value="       palavra_passe            TEXT (hash)" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;top=0;left=0;bottom=0;right=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontStyle=0;align=left;spacingLeft=8;fillColor=#ffffff;fontColor=#222222;" vertex="1" parent="tbl-utilizadores">
+          <mxGeometry y="122" width="270" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="u-r5" value="       papel                           TEXT" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;top=0;left=0;bottom=0;right=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontStyle=0;align=left;spacingLeft=8;fillColor=#ffffff;fontColor=#222222;" vertex="1" parent="tbl-utilizadores">
+          <mxGeometry y="152" width="270" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="u-r6" value="       criado_em                       TEXT" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;top=0;left=0;bottom=0;right=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontStyle=0;align=left;spacingLeft=8;fillColor=#ffffff;fontColor=#222222;" vertex="1" parent="tbl-utilizadores">
+          <mxGeometry y="182" width="270" height="30" as="geometry" />
+        </mxCell>
+
+        <mxCell id="tbl-perfis" value="perfis" style="shape=table;startSize=32;container=1;collapsible=1;childLayout=tableLayout;fixedRows=1;rowLines=1;fontStyle=1;align=center;resizeLast=1;fillColor=#C00000;fontColor=#ffffff;strokeColor=#C00000;" vertex="1" parent="1">
+          <mxGeometry x="410" y="40" width="320" height="422" as="geometry" />
+        </mxCell>
+        <mxCell id="p-r1" value="PK   id                                     INTEGER" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;top=0;left=0;bottom=0;right=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontStyle=0;align=left;spacingLeft=8;fillColor=#ffffff;fontColor=#222222;" vertex="1" parent="tbl-perfis">
+          <mxGeometry y="32" width="320" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="p-r2" value="FK   utilizador_id       INTEGER → utilizadores" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;top=0;left=0;bottom=0;right=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontStyle=0;align=left;spacingLeft=8;fillColor=#ffffff;fontColor=#222222;" vertex="1" parent="tbl-perfis">
+          <mxGeometry y="62" width="320" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="p-r3" value="       codigo                           TEXT · UNIQUE" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;top=0;left=0;bottom=0;right=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontStyle=0;align=left;spacingLeft=8;fillColor=#ffffff;fontColor=#222222;" vertex="1" parent="tbl-perfis">
+          <mxGeometry y="92" width="320" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="p-r4" value="       nome                                     TEXT" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;top=0;left=0;bottom=0;right=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontStyle=0;align=left;spacingLeft=8;fillColor=#ffffff;fontColor=#222222;" vertex="1" parent="tbl-perfis">
+          <mxGeometry y="122" width="320" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="p-r5" value="       tipo                                     TEXT" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;top=0;left=0;bottom=0;right=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontStyle=0;align=left;spacingLeft=8;fillColor=#ffffff;fontColor=#222222;" vertex="1" parent="tbl-perfis">
+          <mxGeometry y="152" width="320" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="p-r6" value="       categoria                                TEXT" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;top=0;left=0;bottom=0;right=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontStyle=0;align=left;spacingLeft=8;fillColor=#ffffff;fontColor=#222222;" vertex="1" parent="tbl-perfis">
+          <mxGeometry y="182" width="320" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="p-r7" value="       bio                                      TEXT" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;top=0;left=0;bottom=0;right=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontStyle=0;align=left;spacingLeft=8;fillColor=#ffffff;fontColor=#222222;" vertex="1" parent="tbl-perfis">
+          <mxGeometry y="212" width="320" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="p-r8" value="       telefone                                 TEXT" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;top=0;left=0;bottom=0;right=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontStyle=0;align=left;spacingLeft=8;fillColor=#ffffff;fontColor=#222222;" vertex="1" parent="tbl-perfis">
+          <mxGeometry y="242" width="320" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="p-r9" value="       email                                    TEXT" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;top=0;left=0;bottom=0;right=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontStyle=0;align=left;spacingLeft=8;fillColor=#ffffff;fontColor=#222222;" vertex="1" parent="tbl-perfis">
+          <mxGeometry y="272" width="320" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="p-r10" value="       morada / redes                 TEXT · opcional" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;top=0;left=0;bottom=0;right=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontStyle=0;align=left;spacingLeft=8;fillColor=#ffffff;fontColor=#222222;" vertex="1" parent="tbl-perfis">
+          <mxGeometry y="302" width="320" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="p-r11" value="       tema                                     TEXT" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;top=0;left=0;bottom=0;right=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontStyle=0;align=left;spacingLeft=8;fillColor=#ffffff;fontColor=#222222;" vertex="1" parent="tbl-perfis">
+          <mxGeometry y="332" width="320" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="p-r12" value="       acessos                               INTEGER" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;top=0;left=0;bottom=0;right=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontStyle=0;align=left;spacingLeft=8;fillColor=#ffffff;fontColor=#222222;" vertex="1" parent="tbl-perfis">
+          <mxGeometry y="362" width="320" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="p-r13" value="       arquivado_em                   TEXT · opcional" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;top=0;left=0;bottom=0;right=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontStyle=0;align=left;spacingLeft=8;fillColor=#ffffff;fontColor=#222222;" vertex="1" parent="tbl-perfis">
+          <mxGeometry y="392" width="320" height="30" as="geometry" />
+        </mxCell>
+
+        <mxCell id="tbl-blocos" value="blocos" style="shape=table;startSize=32;container=1;collapsible=1;childLayout=tableLayout;fixedRows=1;rowLines=1;fontStyle=1;align=center;resizeLast=1;fillColor=#C00000;fontColor=#ffffff;strokeColor=#C00000;" vertex="1" parent="1">
+          <mxGeometry x="830" y="90" width="290" height="242" as="geometry" />
+        </mxCell>
+        <mxCell id="b-r1" value="PK   id                              INTEGER" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;top=0;left=0;bottom=0;right=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontStyle=0;align=left;spacingLeft=8;fillColor=#ffffff;fontColor=#222222;" vertex="1" parent="tbl-blocos">
+          <mxGeometry y="32" width="290" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="b-r2" value="FK   perfil_id             INTEGER → perfis" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;top=0;left=0;bottom=0;right=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontStyle=0;align=left;spacingLeft=8;fillColor=#ffffff;fontColor=#222222;" vertex="1" parent="tbl-blocos">
+          <mxGeometry y="62" width="290" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="b-r3" value="       tipo                               TEXT" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;top=0;left=0;bottom=0;right=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontStyle=0;align=left;spacingLeft=8;fillColor=#ffffff;fontColor=#222222;" vertex="1" parent="tbl-blocos">
+          <mxGeometry y="92" width="290" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="b-r4" value="       titulo                             TEXT" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;top=0;left=0;bottom=0;right=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontStyle=0;align=left;spacingLeft=8;fillColor=#ffffff;fontColor=#222222;" vertex="1" parent="tbl-blocos">
+          <mxGeometry y="122" width="290" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="b-r5" value="       conteudo                           TEXT" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;top=0;left=0;bottom=0;right=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontStyle=0;align=left;spacingLeft=8;fillColor=#ffffff;fontColor=#222222;" vertex="1" parent="tbl-blocos">
+          <mxGeometry y="152" width="290" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="b-r6" value="       cliques                         INTEGER" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;top=0;left=0;bottom=0;right=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontStyle=0;align=left;spacingLeft=8;fillColor=#ffffff;fontColor=#222222;" vertex="1" parent="tbl-blocos">
+          <mxGeometry y="182" width="290" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="b-r7" value="       ativo                   INTEGER (0/1)" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;top=0;left=0;bottom=0;right=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontStyle=0;align=left;spacingLeft=8;fillColor=#ffffff;fontColor=#222222;" vertex="1" parent="tbl-blocos">
+          <mxGeometry y="212" width="290" height="30" as="geometry" />
+        </mxCell>
+
+        <mxCell id="rel-1" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#C00000;strokeWidth=2;endArrow=none;" edge="1" parent="1" source="u-r1" target="p-r2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rel-2" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#C00000;strokeWidth=2;endArrow=none;" edge="1" parent="1" source="p-r1" target="b-r2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
