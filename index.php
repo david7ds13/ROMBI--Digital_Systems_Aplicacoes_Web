@@ -1,27 +1,8 @@
-<!doctype html>
-<html lang="pt">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>ROMBI - Perfis Digitais</title>
-    <link rel="icon" href="imagens/favicon.png">
-    <link rel="stylesheet" href="css/style.css?v=4">
-</head>
-<body>
-
-    <header>
-        <div class="contentor" id="barra">
-            <a id="logo" href="index.html"><img src="imagens/logo-rombi.png" alt="logótipo da ROMBI"></a>
-
-            <nav>
-                <a class="nav-link activo" href="index.html">Início</a>
-                <a class="nav-link" href="templates.html">Criar Perfil</a>
-                <a class="nav-link" href="perfil.html">Ver Exemplo</a>
-                <a class="nav-link" href="contactos.html">Contactos</a>
-                <a class="nav-link" href="entrar.html">Entrar</a>
-            </nav>
-        </div>
-    </header>
+<?php
+$tituloPagina = 'ROMBI - Perfis Digitais';
+$paginaAtual = 'inicio';
+require __DIR__ . '/inc/cabecalho.php';
+?>
 
     <main>
 
@@ -32,8 +13,8 @@
                     Cria o perfil digital do teu negócio com menu, Wi-Fi, horário, avaliações
                     do Google e contactos. Os clientes abrem-no com um toque NFC ou com o QR Code.
                 </p>
-                <a class="botao" href="templates.html">Criar Perfil Grátis</a>
-                <a class="botao botao-branco" href="perfil.html">Ver exemplo</a>
+                <a class="botao" href="templates.php">Criar Perfil Grátis</a>
+                <a class="botao botao-branco" href="perfil.php">Ver exemplo</a>
             </div>
 
             <div class="telemovel">
@@ -100,43 +81,10 @@
             <div id="chamada">
                 <h2>Pronto para começar?</h2>
                 <p>Criar o perfil demora menos de 2 minutos.</p>
-                <a class="botao" href="templates.html">Começar agora</a>
+                <a class="botao" href="templates.php">Começar agora</a>
             </div>
         </section>
 
     </main>
 
-    <footer>
-        <div class="contentor">
-            <div id="rodape">
-                <div>
-                    <img class="logo-rodape" src="imagens/logo-rombi-branco.png" alt="logótipo da ROMBI">
-                    <p>Perfis digitais e cartões NFC para negócios e profissionais.</p>
-                </div>
-                <div>
-                    <h2>Páginas</h2>
-                    <ul>
-                        <li><a href="templates.html">Criar Perfil</a></li>
-                        <li><a href="perfil.html">Exemplo de perfil</a></li>
-                        <li><a href="painel.html">Painel</a></li>
-                        <li><a href="admin.html">Administração</a></li>
-                    </ul>
-                </div>
-                <div>
-                    <h2>Contactos</h2>
-                    <ul>
-                        <li>Coimbra e Aveiro</li>
-                        <li><a href="mailto:geral@rombi.pt">geral@rombi.pt</a></li>
-                    </ul>
-                    <div id="redes">
-                        <a href="https://www.instagram.com/" target="_blank"><img src="imagens/icons/mdi--instagram-branco.svg" alt="instagram da ROMBI"></a>
-                        <a href="https://www.facebook.com/" target="_blank"><img src="imagens/icons/mdi--facebook-branco.svg" alt="facebook da ROMBI"></a>
-                    </div>
-                </div>
-            </div>
-            <p class="direitos">© 2026 ROMBI - Aplicações Web, ISCAC</p>
-        </div>
-    </footer>
-
-</body>
-</html>
+<?php require __DIR__ . '/inc/rodape.php'; ?>
