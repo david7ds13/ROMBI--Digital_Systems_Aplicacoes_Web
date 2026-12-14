@@ -11,30 +11,43 @@ Projeto de Aplicações Web - Licenciatura em Informática de Gestão, ISCAC, 20
 ## Tecnologias
 
 - HTML5
-- CSS3 (flexbox)
-- JavaScript (a partir da Entrega 3)
+- CSS3 (flexbox, mobile-first)
+- JavaScript (DOM, eventos, filtros, validação, `localStorage`, `<dialog>`)
+- PHP 8 (includes modulares, sessões, `password_hash`/`password_verify`, padrão PRG)
+- SQLite + PDO (3 tabelas relacionais com chaves estrangeiras)
 
-## Demonstração Online (GitHub Pages)
+## Como correr localmente
 
-O website pode ser testado diretamente em:
-👉 **[https://david7ds13.github.io/ROMBI--Digital_Systems_Aplicacoes_Web/](https://david7ds13.github.io/ROMBI--Digital_Systems_Aplicacoes_Web/)**
+O projeto usa PHP e SQLite, pelo que deve ser executado através do servidor embutido do PHP (ou XAMPP/Laragon):
 
-## Páginas
+1. Criar (ou repor) a base de dados inicial:
+   ```bash
+   php bd/criar-bd.php
+   ```
+2. Iniciar o servidor local na pasta do projeto:
+   ```bash
+   php -S localhost:8000
+   ```
+3. Abrir `http://localhost:8000` no browser.
 
-- `index.html` - página inicial
-- `templates.html` - escolher um template ou começar do zero
-- `criar-perfil.html` - formulário para criar o perfil e pré-visualização
-- `perfil.html` - perfil público de exemplo (o que o cliente vê)
-- `painel.html` - painel do dono do negócio
-- `admin.html` - administração da plataforma
-- `contactos.html` - perguntas frequentes e formulário
-- `entrar.html` - login
+### Contas de teste
 
-Os mockups estão na pasta `mockups` (ficheiro `rombi-mockups.drawio`).
+- **Administrador:** `admin@rombi.pt` / palavra-passe: `rombi2026`
+- **Dono (Café Mondego):** `ana@cafemondego.pt` / palavra-passe: `rombi2026`
 
-## Como abrir
+## Páginas e estrutura
 
-Abrir o `index.html` no browser ou usar o Live Server no VS Code.
+- `index.php` - página inicial
+- `templates.php` - escolher um template com filtros e pesquisa (`js/templates.js`)
+- `criar-perfil.php` - criar/editar perfil na BD com pré-visualização ao vivo (`js/criar-perfil.js`)
+- `perfil.php` - perfil público dinâmico (`?codigo=...`) com contagem de acessos
+- `painel.php` - painel do dono autenticado com métricas e blocos da BD
+- `admin.php` - administração protegida: ver, editar, arquivar/reativar e apagar perfis
+- `contactos.php` - perguntas frequentes e formulário validado (`js/contactos.js`)
+- `entrar.php` / `sair.php` - autenticação com sessões
+- `inc/` - cabeçalho, rodapé, sessão e proteção de rotas
+- `bd/` - `esquema.sql`, `dados.sql`, `criar-bd.php`, `ligacao.php` e `rombi.sqlite`
+- `mockups/` - esquemas em draw.io (`rombi-mockups.drawio`, `esquema-bd.drawio`, `esquema-bd.png`)
 
 ## Sites úteis
 
@@ -45,5 +58,5 @@ Abrir o `index.html` no browser ou usar o Live Server no VS Code.
 
 - [x] Entrega 1 - descrição e mockups
 - [x] Entrega 2 - estrutura e responsividade
-- [ ] Entrega 3 - interatividade e dados
+- [x] Entrega 3 - interatividade e dados
 - [ ] Entrega 4 - apresentação
